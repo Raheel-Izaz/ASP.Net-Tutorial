@@ -1,0 +1,23 @@
+﻿@model IEnumerable<CRUDInNetMVC.Models.Product>
+@{
+    ViewData["Title"] = "Home Page";
+}
+
+<div class="continer">
+    <div class="row">
+        @foreach (var item in Model)
+        {
+            
+        <div class="col-4">
+            <div class="card" style="width: 18rem;">
+                <img src="~/@item.imagePath" class="card-img-top" alt="">
+                <div class="card-body">
+                    <h5 class="card-title">@item.Name</h5>
+                    <p class="card-text">@item.Description</p>
+                    <a asp-route-id="@item.Id" class="btn btn-primary">Details</a>
+                </div>
+            </div>
+        </div>
+        }
+    </div>
+</div>
