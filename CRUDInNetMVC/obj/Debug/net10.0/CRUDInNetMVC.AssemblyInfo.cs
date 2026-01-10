@@ -15,7 +15,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CRUDInNetMVC")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6b0a5a8fa3bf9c6c47427cb57f5c1decdc980e9e")]
 [assembly: System.Reflection.AssemblyProductAttribute("CRUDInNetMVC")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CRUDInNetMVC")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

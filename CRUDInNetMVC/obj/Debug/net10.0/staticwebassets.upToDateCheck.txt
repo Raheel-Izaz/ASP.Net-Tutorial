@@ -63,6 +63,7 @@ wwwroot\lib\jquery\dist\jquery.slim.min.map
 wwwroot\lib\jquery\LICENSE.txt
 wwwroot\uploads\productImages\c7186281-ebc8-4fd4-a9e0-a527a8e18e8e.png
 wwwroot\uploads\productImages\eb43a441-d555-4a9f-a998-ba4e34f9e450.jpg
+wwwroot\uploads\productImages\477e87b3-12da-497c-817d-3783f3d0b996.png
 E:\APPTECH\HDSE-I PS\ASP.Net MVC\CRUDInNetMVC\CRUDInNetMVC\wwwroot\css\site.css
 E:\APPTECH\HDSE-I PS\ASP.Net MVC\CRUDInNetMVC\CRUDInNetMVC\wwwroot\favicon.ico
 E:\APPTECH\HDSE-I PS\ASP.Net MVC\CRUDInNetMVC\CRUDInNetMVC\wwwroot\js\site.js
